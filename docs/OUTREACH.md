@@ -1,25 +1,25 @@
 # Outreach — Phase 0
 
-Generated 2026-12-01T11:51:41Z from `data/latest.json`. Do not hand-edit; regenerate with
+Generated 2026-12-02T10:54:08Z from `data/latest.json`. Do not hand-edit; regenerate with
 `python build_site.py`.
 
 ## The three numbers to lead with
 
-- **317 of 363 Injective perp markets (87.3%)** had no two-sided quote at snapshot time.
-- The median quoted market is **60.4 bps wide** (BTC: 9.2 bps).
-- **Median two-sided depth inside 25 bps: $17.2k.** The whole venue holds $1.27M within 25 bps.
+- **290 of 363 Injective perp markets (79.9%)** had no two-sided quote at snapshot time.
+- The median quoted market is **58.8 bps wide** (BTC: 5.7 bps).
+- **Median two-sided depth inside 25 bps: $500.** The whole venue holds $1.73M within 25 bps.
 
 ## Target list — volume is arriving, book is not
 
 | Market | Score | Spread bps | Depth ≤25 bps | 24h volume | Scorecard |
 |---|---|---|---|---|---|
-| `USDNOK/USDC PERP` | 23 E | — | $0 | $958.4k | [scorecard](docs/scorecards/usdnok-usdc-perp.html) |
-| `INTC/USDC PERP` | 20 E | — | $0 | $583.5k | [scorecard](docs/scorecards/intc-usdc-perp.html) |
-| `USTECH/USDC PERP` | 20 E | — | $0 | $582.4k | [scorecard](docs/scorecards/ustech-usdc-perp.html) |
-| `EURUSD/USDC PERP` | 40 D | 19,999.6 | $100 | $371.8k | [scorecard](docs/scorecards/eurusd-usdc-perp.html) |
-| `XAG/USDC PERP` | 41 D | 19,999.1 | $18 | $550.0k | [scorecard](docs/scorecards/xag-usdc-perp.html) |
-| `FLOKI/USDC PERP` | 44 D | 739.9 | $11 | $166.8k | [scorecard](docs/scorecards/floki-usdc-perp.html) |
-| `MU/USDC PERP` | 45 D | 19,999.4 | $10 | $546.3k | [scorecard](docs/scorecards/mu-usdc-perp.html) |
+| `SICI/USDC PERP` | 23 E | — | $0 | $1.04M | [scorecard](docs/scorecards/sici-usdc-perp.html) |
+| `USDSEK/USDC PERP` | 19 F | — | $0 | $471.5k | [scorecard](docs/scorecards/usdsek-usdc-perp.html) |
+| `AFRM/USDC PERP` | 18 F | — | $0 | $342.4k | [scorecard](docs/scorecards/afrm-usdc-perp.html) |
+| `XAG/USDC PERP` | 34 E | 19,999.1 | $18 | $58.1k | [scorecard](docs/scorecards/xag-usdc-perp.html) |
+| `MU/USDC PERP` | 40 D | 19,999.4 | $10 | $114.8k | [scorecard](docs/scorecards/mu-usdc-perp.html) |
+| `MRNA/USDC PERP` | 41 D | 740.0 | $10 | $87.0k | [scorecard](docs/scorecards/mrna-usdc-perp.html) |
+| `PUMP/USDC PERP` | 50 D | 57.8 | $50 | $81.9k | [scorecard](docs/scorecards/pump-usdc-perp.html) |
 
 ## How to find who to email
 
@@ -37,17 +37,17 @@ owns the market's liquidity.
 ## Fill-in values
 
 ```
-BTC/USDC PERP: score=85.9A spread=9.2 depth25=$141.1k vol24h=$1.32M url=<site>/scorecards/btc-usdc-perp.html
-ETH/USDC PERP: score=84.8A spread=28.7 depth25=$151.3k vol24h=$1.36M url=<site>/scorecards/eth-usdc-perp.html
-INJ/USDC PERP: score=64.3C spread=7.5 depth25=$2 vol24h=$1.94M url=<site>/scorecards/inj-usdc-perp.html
-USDNOK/USDC PERP: score=22.9E spread=— depth25=$0 vol24h=$958.4k url=<site>/scorecards/usdnok-usdc-perp.html
-INTC/USDC PERP: score=20.4E spread=— depth25=$0 vol24h=$583.5k url=<site>/scorecards/intc-usdc-perp.html
-USTECH/USDC PERP: score=20.4E spread=— depth25=$0 vol24h=$582.4k url=<site>/scorecards/ustech-usdc-perp.html
-EURUSD/USDC PERP: score=40.1D spread=19,999.6 depth25=$100 vol24h=$371.8k url=<site>/scorecards/eurusd-usdc-perp.html
-XAG/USDC PERP: score=41.1D spread=19,999.1 depth25=$18 vol24h=$550.0k url=<site>/scorecards/xag-usdc-perp.html
-FLOKI/USDC PERP: score=43.8D spread=739.9 depth25=$11 vol24h=$166.8k url=<site>/scorecards/floki-usdc-perp.html
-MU/USDC PERP: score=45.0D spread=19,999.4 depth25=$10 vol24h=$546.3k url=<site>/scorecards/mu-usdc-perp.html
-BTC benchmark: spread=9.2 depth25=$141.1k
+BTC/USDC PERP: score=95.8A spread=5.7 depth25=$444.2k vol24h=$7.42M url=<site>/scorecards/btc-usdc-perp.html
+ETH/USDC PERP: score=94.9A spread=6.0 depth25=$339.9k vol24h=$8.54M url=<site>/scorecards/eth-usdc-perp.html
+INJ/USDC PERP: score=86.5A spread=14.1 depth25=$85.2k vol24h=$6.67M url=<site>/scorecards/inj-usdc-perp.html
+SICI/USDC PERP: score=23.1E spread=— depth25=$0 vol24h=$1.04M url=<site>/scorecards/sici-usdc-perp.html
+USDSEK/USDC PERP: score=19.3F spread=— depth25=$0 vol24h=$471.5k url=<site>/scorecards/usdsek-usdc-perp.html
+AFRM/USDC PERP: score=17.7F spread=— depth25=$0 vol24h=$342.4k url=<site>/scorecards/afrm-usdc-perp.html
+XAG/USDC PERP: score=33.8E spread=19,999.1 depth25=$18 vol24h=$58.1k url=<site>/scorecards/xag-usdc-perp.html
+MU/USDC PERP: score=40.0D spread=19,999.4 depth25=$10 vol24h=$114.8k url=<site>/scorecards/mu-usdc-perp.html
+MRNA/USDC PERP: score=41.3D spread=740.0 depth25=$10 vol24h=$87.0k url=<site>/scorecards/mrna-usdc-perp.html
+PUMP/USDC PERP: score=49.9D spread=57.8 depth25=$50 vol24h=$81.9k url=<site>/scorecards/pump-usdc-perp.html
+BTC benchmark: spread=5.7 depth25=$444.2k
 ```
 
 ## Email A — launch desk (markets with a book but broken microstructure)
