@@ -37,28 +37,28 @@ ul{margin:0;padding-left:18px}li{margin:9px 0}
 </style></head><body><div class="wrap">
 <div class="kicker">Injective Market Desk · market scorecard</div>
 <h1>INJ/USDC PERP</h1>
-<div class="sub">Snapshot 2026-12-06T07:33:27Z · oracle ChainlinkDataStreams · market <code>0x790aee464fbbd02c…</code></div>
+<div class="sub">Snapshot 2026-12-06T17:09:54Z · oracle ChainlinkDataStreams · market <code>0x790aee464fbbd02c…</code></div>
 
-<div class="verdict"><b>Grade B (65.0/100) — healthy for its tier.</b> Two-sided, 1.4 bps wide with $0 of depth inside 25 bps.</div>
+<div class="verdict"><b>Grade A (85.6/100) — healthy for its tier.</b> Two-sided, 32.5 bps wide with $79.8k of depth inside 25 bps.</div>
 
 <div class="grid">
-  <div class="cell"><div class="k">Health score</div><div class="v">65.0<span style="color:var(--dim);font-size:14px"> /100 · B</span></div></div>
-  <div class="cell"><div class="k">Spread</div><div class="v">1.4<span style="color:var(--dim);font-size:14px"> bps</span></div></div>
-  <div class="cell"><div class="k">Depth ≤25 bps</div><div class="v">$0</div></div>
-  <div class="cell"><div class="k">24h volume</div><div class="v">$4.09M</div></div>
+  <div class="cell"><div class="k">Health score</div><div class="v">85.6<span style="color:var(--dim);font-size:14px"> /100 · A</span></div></div>
+  <div class="cell"><div class="k">Spread</div><div class="v">32.5<span style="color:var(--dim);font-size:14px"> bps</span></div></div>
+  <div class="cell"><div class="k">Depth ≤25 bps</div><div class="v">$79.8k</div></div>
+  <div class="cell"><div class="k">24h volume</div><div class="v">$4.69M</div></div>
 </div>
 
 <h2>What the book says</h2>
-<ul><li><span class='tag'>thin</span> Two-sided depth within 25 bps of the touch is $0. BTC holds $159.4k in the same band.</li><li><span class='tag'>imbalanced</span> Book is 100% one-sided toward the ask. Directional resting interest, not market making.</li><li><span class='tag'>vol-gap</span> 24h volume is $4.09M against $0 of two-sided depth. Volume is arriving without a book to absorb it — the fill quality is not visible from the volume number alone.</li></ul>
+<ul><li><span class='tag'>wide-mid</span> Spread is 32.5 bps versus 7.7 bps on BTC — tradeable for retail size, expensive for anyone hedging.</li></ul>
 
 <h2>Versus the benchmark</h2>
 <table>
 <tr><th>Metric</th><th class="num">INJ</th><th class="num">BTC/USDC PERP</th></tr>
-<tr><td>Health score</td><td class='num'>65.0</td><td class='num'>92.6</td></tr><tr><td>Spread (bps)</td><td class='num'>1.4</td><td class='num'>7.5</td></tr><tr><td>Depth ≤25 bps (USD)</td><td class='num'>$0</td><td class='num'>$159.4k</td></tr><tr><td>Depth ≤100 bps (USD)</td><td class='num'>$142.2k</td><td class='num'>$581.4k</td></tr><tr><td>Book concentration (HHI)</td><td class='num'>0.13</td><td class='num'>0.26</td></tr><tr><td>Book imbalance</td><td class='num'>-100%</td><td class='num'>+0%</td></tr><tr><td>Levels (bid / ask)</td><td class='num'>20 / 20</td><td class='num'>10 / 6</td></tr><tr><td>24h volume (USD)</td><td class='num'>$4.09M</td><td class='num'>$3.72M</td></tr><tr><td>Round trip: spread + 2×taker</td><td class='num'>1.4</td><td class='num'>7.5</td></tr>
+<tr><td>Health score</td><td class='num'>85.6</td><td class='num'>94.9</td></tr><tr><td>Spread (bps)</td><td class='num'>32.5</td><td class='num'>7.7</td></tr><tr><td>Depth ≤25 bps (USD)</td><td class='num'>$79.8k</td><td class='num'>$294.1k</td></tr><tr><td>Depth ≤100 bps (USD)</td><td class='num'>$152.6k</td><td class='num'>$714.4k</td></tr><tr><td>Book concentration (HHI)</td><td class='num'>0.13</td><td class='num'>0.19</td></tr><tr><td>Book imbalance</td><td class='num'>-14%</td><td class='num'>-0%</td></tr><tr><td>Levels (bid / ask)</td><td class='num'>20 / 20</td><td class='num'>12 / 8</td></tr><tr><td>24h volume (USD)</td><td class='num'>$4.69M</td><td class='num'>$3.41M</td></tr><tr><td>Round trip: spread + 2×taker</td><td class='num'>32.5</td><td class='num'>7.7</td></tr>
 </table>
 
 <h2>What to do next</h2>
-<ul><li>Put at least $5k of two-sided size within 25 bps (currently $0).</li><li>Re-measure on a fixed cadence. One snapshot is an anecdote; the hourly series is what tells you whether a maker incentive worked.</li></ul>
+<ul><li>Re-measure on a fixed cadence. One snapshot is an anecdote; the hourly series is what tells you whether a maker incentive worked.</li></ul>
 
 <div class="note">Taker fee on this market reads 0.01 bps from the market metadata
 (<code>taker_fee_rate</code>), so the round-trip column is dominated by spread, not fees. Funding,
