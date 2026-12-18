@@ -1,25 +1,25 @@
 # Outreach — Phase 0
 
-Generated 2026-12-18T06:36:03Z from `data/latest.json`. Do not hand-edit; regenerate with
+Generated 2026-12-18T13:53:05Z from `data/latest.json`. Do not hand-edit; regenerate with
 `python build_site.py`.
 
 ## The three numbers to lead with
 
-- **275 of 363 Injective perp markets (75.8%)** had no two-sided quote at snapshot time.
-- The median quoted market is **57.0 bps wide** (BTC: 51.6 bps).
-- **Median two-sided depth inside 25 bps: $23.** The whole venue holds $1.08M within 25 bps.
+- **267 of 363 Injective perp markets (73.6%)** had no two-sided quote at snapshot time.
+- The median quoted market is **59.4 bps wide** (BTC: 10.2 bps).
+- **Median two-sided depth inside 25 bps: $18.** The whole venue holds $1.48M within 25 bps.
 
 ## Target list — volume is arriving, book is not
 
 | Market | Score | Spread bps | Depth ≤25 bps | 24h volume | Scorecard |
 |---|---|---|---|---|---|
 | `SICI/USDC PERP` | 23 E | — | $0 | $1.06M | [scorecard](docs/scorecards/sici-usdc-perp.html) |
-| `USDHKD/USDC PERP` | 20 E | — | $0 | $544.0k | [scorecard](docs/scorecards/usdhkd-usdc-perp.html) |
+| `USDHKD/USDC PERP` | 20 E | — | $0 | $544.1k | [scorecard](docs/scorecards/usdhkd-usdc-perp.html) |
 | `GBPUSD/USDC PERP` | 13 F | — | $0 | $128.8k | [scorecard](docs/scorecards/gbpusd-usdc-perp.html) |
-| `COST/USDC PERP` | 31 E | 718.7 | $11 | $51.8k | [scorecard](docs/scorecards/cost-usdc-perp.html) |
-| `GS/USDC PERP` | 41 D | 740.1 | $10 | $65.1k | [scorecard](docs/scorecards/gs-usdc-perp.html) |
-| `MRNA/USDC PERP` | 44 D | 740.3 | $11 | $180.7k | [scorecard](docs/scorecards/mrna-usdc-perp.html) |
-| `WLD/USDC PERP` | 51 C | 62.3 | $18 | $58.6k | [scorecard](docs/scorecards/wld-usdc-perp.html) |
+| `NEAR/USDC PERP` | 30 E | 526.0 | $0 | $52.0k | [scorecard](docs/scorecards/near-usdc-perp.html) |
+| `MRNA/USDC PERP` | 32 E | 739.9 | $11 | $77.7k | [scorecard](docs/scorecards/mrna-usdc-perp.html) |
+| `EURUSD/USDC PERP` | 35 D | 19,999.6 | $18 | $92.5k | [scorecard](docs/scorecards/eurusd-usdc-perp.html) |
+| `RUNE/USDC PERP` | 40 D | 739.8 | $10 | $51.1k | [scorecard](docs/scorecards/rune-usdc-perp.html) |
 
 ## How to find who to email
 
@@ -37,17 +37,17 @@ owns the market's liquidity.
 ## Fill-in values
 
 ```
-BTC/USDC PERP: score=82.0A spread=51.6 depth25=$44.9k vol24h=$8.16M url=<site>/scorecards/btc-usdc-perp.html
-ETH/USDC PERP: score=82.1A spread=50.5 depth25=$44.9k vol24h=$6.90M url=<site>/scorecards/eth-usdc-perp.html
-INJ/USDC PERP: score=88.5A spread=11.8 depth25=$60.0k vol24h=$8.52M url=<site>/scorecards/inj-usdc-perp.html
+BTC/USDC PERP: score=94.4A spread=10.2 depth25=$293.5k vol24h=$4.59M url=<site>/scorecards/btc-usdc-perp.html
+ETH/USDC PERP: score=92.6A spread=14.8 depth25=$249.8k vol24h=$3.80M url=<site>/scorecards/eth-usdc-perp.html
+INJ/USDC PERP: score=90.3A spread=12.1 depth25=$99.9k vol24h=$4.39M url=<site>/scorecards/inj-usdc-perp.html
 SICI/USDC PERP: score=23.1E spread=— depth25=$0 vol24h=$1.06M url=<site>/scorecards/sici-usdc-perp.html
-USDHKD/USDC PERP: score=20.0E spread=— depth25=$0 vol24h=$544.0k url=<site>/scorecards/usdhkd-usdc-perp.html
+USDHKD/USDC PERP: score=20.0E spread=— depth25=$0 vol24h=$544.1k url=<site>/scorecards/usdhkd-usdc-perp.html
 GBPUSD/USDC PERP: score=12.8F spread=— depth25=$0 vol24h=$128.8k url=<site>/scorecards/gbpusd-usdc-perp.html
-COST/USDC PERP: score=30.7E spread=718.7 depth25=$11 vol24h=$51.8k url=<site>/scorecards/cost-usdc-perp.html
-GS/USDC PERP: score=41.1D spread=740.1 depth25=$10 vol24h=$65.1k url=<site>/scorecards/gs-usdc-perp.html
-MRNA/USDC PERP: score=44.1D spread=740.3 depth25=$11 vol24h=$180.7k url=<site>/scorecards/mrna-usdc-perp.html
-WLD/USDC PERP: score=51.2C spread=62.3 depth25=$18 vol24h=$58.6k url=<site>/scorecards/wld-usdc-perp.html
-BTC benchmark: spread=51.6 depth25=$44.9k
+NEAR/USDC PERP: score=30.4E spread=526.0 depth25=$0 vol24h=$52.0k url=<site>/scorecards/near-usdc-perp.html
+MRNA/USDC PERP: score=31.9E spread=739.9 depth25=$11 vol24h=$77.7k url=<site>/scorecards/mrna-usdc-perp.html
+EURUSD/USDC PERP: score=35.3D spread=19,999.6 depth25=$18 vol24h=$92.5k url=<site>/scorecards/eurusd-usdc-perp.html
+RUNE/USDC PERP: score=40.1D spread=739.8 depth25=$10 vol24h=$51.1k url=<site>/scorecards/rune-usdc-perp.html
+BTC benchmark: spread=10.2 depth25=$293.5k
 ```
 
 ## Email A — launch desk (markets with a book but broken microstructure)
