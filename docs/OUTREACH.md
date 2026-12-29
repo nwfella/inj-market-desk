@@ -1,13 +1,13 @@
 # Outreach — Phase 0
 
-Generated 2026-12-29T01:54:52Z from `data/latest.json`. Do not hand-edit; regenerate with
+Generated 2026-12-29T09:36:38Z from `data/latest.json`. Do not hand-edit; regenerate with
 `python build_site.py`.
 
 ## The three numbers to lead with
 
 - **270 of 363 Injective perp markets (74.4%)** had no two-sided quote at snapshot time.
-- The median quoted market is **93.2 bps wide** (BTC: 69.6 bps).
-- **Median two-sided depth inside 25 bps: $18.** The whole venue holds $868.4k within 25 bps.
+- The median quoted market is **140.0 bps wide** (BTC: 6.2 bps).
+- **Median two-sided depth inside 25 bps: $18.** The whole venue holds $1.31M within 25 bps.
 
 ## Target list — volume is arriving, book is not
 
@@ -15,11 +15,11 @@ Generated 2026-12-29T01:54:52Z from `data/latest.json`. Do not hand-edit; regene
 |---|---|---|---|---|---|
 | `USDHKD/USDC PERP` | 20 E | — | $0 | $541.5k | [scorecard](docs/scorecards/usdhkd-usdc-perp.html) |
 | `SICI/USDC PERP` | 17 F | — | $0 | $273.2k | [scorecard](docs/scorecards/sici-usdc-perp.html) |
-| `AMD/USDC PERP` | 16 F | — | $0 | $252.6k | [scorecard](docs/scorecards/amd-usdc-perp.html) |
-| `HIMS/USDC PERP` | 31 E | 1,249.5 | $10 | $58.5k | [scorecard](docs/scorecards/hims-usdc-perp.html) |
-| `SCR/USDC PERP` | 31 E | 1,272.3 | $10 | $61.0k | [scorecard](docs/scorecards/scr-usdc-perp.html) |
+| `ONDO/USDC PERP` | 14 F | — | $0 | $175.4k | [scorecard](docs/scorecards/ondo-usdc-perp.html) |
+| `SNX/USDC PERP` | 31 E | 1,272.0 | $10 | $60.0k | [scorecard](docs/scorecards/snx-usdc-perp.html) |
 | `CELO/USDC PERP` | 32 E | 1,271.8 | $10 | $70.4k | [scorecard](docs/scorecards/celo-usdc-perp.html) |
-| `CRWD/USDC PERP` | 32 E | 1,272.1 | $10 | $84.1k | [scorecard](docs/scorecards/crwd-usdc-perp.html) |
+| `ETHFI/USDC PERP` | 32 E | 1,271.7 | $10 | $84.9k | [scorecard](docs/scorecards/ethfi-usdc-perp.html) |
+| `ALGO/USDC PERP` | 32 E | 1,271.9 | $10 | $88.6k | [scorecard](docs/scorecards/algo-usdc-perp.html) |
 
 ## How to find who to email
 
@@ -37,17 +37,17 @@ owns the market's liquidity.
 ## Fill-in values
 
 ```
-BTC/USDC PERP: score=79.8B spread=69.6 depth25=$41.2k vol24h=$8.59M url=<site>/scorecards/btc-usdc-perp.html
-ETH/USDC PERP: score=81.3A spread=54.0 depth25=$41.0k vol24h=$8.54M url=<site>/scorecards/eth-usdc-perp.html
-INJ/USDC PERP: score=86.8A spread=25.5 depth25=$79.8k vol24h=$2.95M url=<site>/scorecards/inj-usdc-perp.html
+BTC/USDC PERP: score=95.4A spread=6.2 depth25=$323.6k vol24h=$1.63M url=<site>/scorecards/btc-usdc-perp.html
+ETH/USDC PERP: score=93.8A spread=7.0 depth25=$239.7k vol24h=$2.81M url=<site>/scorecards/eth-usdc-perp.html
+INJ/USDC PERP: score=86.2A spread=30.0 depth25=$79.8k vol24h=$1.07M url=<site>/scorecards/inj-usdc-perp.html
 USDHKD/USDC PERP: score=20.0E spread=— depth25=$0 vol24h=$541.5k url=<site>/scorecards/usdhkd-usdc-perp.html
 SICI/USDC PERP: score=16.6F spread=— depth25=$0 vol24h=$273.2k url=<site>/scorecards/sici-usdc-perp.html
-AMD/USDC PERP: score=16.2F spread=— depth25=$0 vol24h=$252.6k url=<site>/scorecards/amd-usdc-perp.html
-HIMS/USDC PERP: score=30.9E spread=1,249.5 depth25=$10 vol24h=$58.5k url=<site>/scorecards/hims-usdc-perp.html
-SCR/USDC PERP: score=31.1E spread=1,272.3 depth25=$10 vol24h=$61.0k url=<site>/scorecards/scr-usdc-perp.html
+ONDO/USDC PERP: score=14.4F spread=— depth25=$0 vol24h=$175.4k url=<site>/scorecards/ondo-usdc-perp.html
+SNX/USDC PERP: score=31.0E spread=1,272.0 depth25=$10 vol24h=$60.0k url=<site>/scorecards/snx-usdc-perp.html
 CELO/USDC PERP: score=31.8E spread=1,271.8 depth25=$10 vol24h=$70.4k url=<site>/scorecards/celo-usdc-perp.html
-CRWD/USDC PERP: score=32.1E spread=1,272.1 depth25=$10 vol24h=$84.1k url=<site>/scorecards/crwd-usdc-perp.html
-BTC benchmark: spread=69.6 depth25=$41.2k
+ETHFI/USDC PERP: score=32.1E spread=1,271.7 depth25=$10 vol24h=$84.9k url=<site>/scorecards/ethfi-usdc-perp.html
+ALGO/USDC PERP: score=32.3E spread=1,271.9 depth25=$10 vol24h=$88.6k url=<site>/scorecards/algo-usdc-perp.html
+BTC benchmark: spread=6.2 depth25=$323.6k
 ```
 
 ## Email A — launch desk (markets with a book but broken microstructure)
